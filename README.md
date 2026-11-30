@@ -1,151 +1,114 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0B1020,45:312E81,100:06B6D4&amp;height=210&amp;section=header&amp;text=NGUYEN%20VO%20DANG%20KHOA&amp;fontSize=34&amp;fontColor=FFFFFF&amp;fontAlignY=38&amp;desc=From%20data%20to%20intelligence.%20From%20ideas%20to%20applications.&amp;descSize=15&amp;descAlignY=59&amp;animation=fadeIn" alt="Nguyen Vo Dang Khoa — From data to intelligence, from ideas to applications" />
+# Nguyễn Võ Đăng Khoa
 
-<a href="https://github.com/khoavd18">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=27&amp;duration=2600&amp;pause=1100&amp;color=22D3EE&amp;center=true&amp;vCenter=true&amp;width=650&amp;height=60&amp;lines=AI+Engineer;Data+Scientist;Data+Engineer" width="650" alt="My roles: AI Engineer, Data Scientist, Data Engineer" />
-</a>
+**AI Engineering · Data Science · Data Engineering**
 
-**Building models. Finding patterns. Connecting data.**
+I build computer vision and RAG applications, and the data pipelines that support them.
 
-<p>
-  <img src="https://img.shields.io/badge/Focus-Computer%20Vision-22D3EE?style=flat-square&amp;labelColor=111827" alt="Focus: Computer Vision" />
-  <img src="https://img.shields.io/badge/Driven%20by-Data%20%26%20Experiments-A78BFA?style=flat-square&amp;labelColor=111827" alt="Driven by data and experiments" />
-  <img src="https://img.shields.io/badge/Based%20in-Vietnam-34D399?style=flat-square&amp;labelColor=111827" alt="Based in Vietnam" />
-</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/khoadang18/) [![Repositories](https://img.shields.io/badge/Repositories-312E81?style=flat-square&logo=github&logoColor=white)](https://github.com/khoavd18?tab=repositories)
 
-<p>
-  <a href="https://www.linkedin.com/in/khoadang18/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://github.com/khoavd18"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" /></a>
-  <a href="https://www.facebook.com/khoa.ang.18"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&amp;logo=facebook&amp;logoColor=white" alt="Facebook" /></a>
-  <a href="https://discord.gg/apolo11"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="Discord" /></a>
-</p>
-
-[About Me](#-about-me) · [Toolkit](#-languages--tools) · [Projects](#-selected-projects) · [GitHub Dashboard](#-github-dashboard)
+[Popular Repositories](#popular-repositories) · [Featured Projects](#featured-projects) · [Toolkit](#toolkit) · [GitHub Activity](#github-activity)
 
 </div>
 
-## 🧑‍💻 About Me
-
-Hi, I'm **Khoa**. I work across **AI engineering, data science, and data engineering**, with a focus on turning data into useful applications. I enjoy preparing datasets, building models, investigating results, and connecting the pieces into a working system.
-
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <h3>🤖 AI Engineer</h3>
-      <p>Computer vision, object detection, image embeddings, and model integration.</p>
-    </td>
-    <td width="33%" valign="top">
-      <h3>🔬 Data Scientist</h3>
-      <p>Data exploration, predictive modeling, sentiment analysis, and forecasting.</p>
-    </td>
-    <td width="33%" valign="top">
-      <h3>⚙️ Data Engineer</h3>
-      <p>Data preparation, SQL, dataset organization, and reproducible processing pipelines.</p>
-    </td>
-  </tr>
-</table>
-
-```python
-current_focus = {
-    "building": "Visual product recognition and similarity search",
-    "exploring": ["Image embeddings", "Model evaluation", "Data pipelines"],
-    "workflow": "Prepare → Train → Evaluate → Integrate → Improve",
-}
-```
-
-## 🛠 Languages & Tools
-
-<p align="center"><em>The tools behind my experiments and applications.</em></p>
-
-<table align="center">
-  <tr>
-    <td align="center" width="160"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="48" height="48" alt="Python" /><br /><strong>Python</strong></td>
-    <td align="center" width="160"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" width="48" height="48" alt="C++" /><br /><strong>C++</strong></td>
-    <td align="center" width="160"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="48" height="48" alt="MySQL" /><br /><strong>MySQL</strong></td>
-    <td align="center" width="160"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg" width="48" height="48" alt="SQLite" /><br /><strong>SQLite</strong></td>
-    <td align="center" width="160"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="48" height="48" alt="Docker" /><br /><strong>Docker</strong></td>
-  </tr>
-  <tr>
-    <td align="center" width="160"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytorch/pytorch-original.svg" width="48" height="48" alt="PyTorch" /><br /><strong>PyTorch</strong></td>
-    <td align="center" width="160"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tensorflow/tensorflow-original.svg" width="48" height="48" alt="TensorFlow" /><br /><strong>TensorFlow</strong></td>
-    <td align="center" width="160"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/keras/keras-original.svg" width="48" height="48" alt="Keras" /><br /><strong>Keras</strong></td>
-    <td align="center" width="160"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/opencv/opencv-original.svg" width="48" height="48" alt="OpenCV" /><br /><strong>OpenCV</strong></td>
-    <td align="center" width="160"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/scikitlearn-original.svg" width="48" height="48" alt="scikit-learn" /><br /><strong>scikit-learn</strong></td>
-  </tr>
-  <tr>
-    <td align="center" width="160"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" width="48" height="48" alt="NumPy" /><br /><strong>NumPy</strong></td>
-    <td align="center" width="160"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" width="48" height="48" alt="Pandas" /><br /><strong>Pandas</strong></td>
-    <td align="center" width="160"><img src="https://cdn.simpleicons.org/scipy/8CAAE6" width="48" height="48" alt="SciPy" /><br /><strong>SciPy</strong></td>
-    <td align="center" width="160"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/plotly/plotly-original.svg" width="48" height="48" alt="Plotly" /><br /><strong>Plotly</strong></td>
-    <td align="center" width="160"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/anaconda/anaconda-original.svg" width="48" height="48" alt="Anaconda" /><br /><strong>Anaconda</strong></td>
-  </tr>
-</table>
-
-## 🚀 Selected Projects
-
+## Popular Repositories
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🛒 Supermarket Checkout</h3>
-      <p>Visual product detection, automatic counting, and live checkout invoices in a web application.</p>
-      <p><code>Computer Vision</code> <code>YOLOv8</code> <code>Flask</code></p>
-      <a href="https://github.com/khoavd18/Supermarket-Checkout"><strong>Explore project →</strong></a>
+      <h3><a href="https://github.com/khoavd18/hr-ats">HR ATS</a></h3>
+      <a href="https://github.com/khoavd18/hr-ats"><img src="https://img.shields.io/github/stars/khoavd18/hr-ats?style=flat-square&amp;color=7C3AED&amp;label=Stars" alt="GitHub stars for HR ATS" /></a>
+      <p>Vietnamese applicant tracking with AI-assisted CV screening and automated recruiting notifications.</p>
+      <p><code>FastAPI</code> <code>Next.js</code> <code>n8n</code></p>
+      <p align="center">
+        <a href="https://github.com/khoavd18/hr-ats/blob/main/docs/assets/hr-ats-demo.png"><img src="https://raw.githubusercontent.com/khoavd18/hr-ats/main/docs/assets/hr-ats-demo.png" width="70%" alt="HR ATS dashboard ranking sample candidates for a job opening" /></a>
+      </p>
     </td>
     <td width="50%" valign="top">
-      <h3>🚦 Wrong Lane App</h3>
-      <p>An application focused on detecting vehicles traveling in the wrong lane.</p>
-      <p><code>Computer Vision</code> <code>Traffic Analysis</code></p>
-      <a href="https://github.com/khoavd18/Wrong-lane-app"><strong>Explore project →</strong></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>💬 ABTE Sentiment DL</h3>
-      <p>Deep learning experiments for extracting insights from text and analyzing sentiment.</p>
-      <p><code>NLP</code> <code>Deep Learning</code></p>
-      <a href="https://github.com/khoavd18/ABTE-Sentiment-DL"><strong>Explore project →</strong></a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>📝 Sentiment Reviews ML</h3>
-      <p>Machine learning approaches to sentiment classification for review text.</p>
-      <p><code>NLP</code> <code>Machine Learning</code></p>
-      <a href="https://github.com/khoavd18/Sentiment-Reviews-ML"><strong>Explore project →</strong></a>
+      <h3><a href="https://github.com/khoavd18/skills">Agent Skills Library</a></h3>
+      <a href="https://github.com/khoavd18/skills"><img src="https://img.shields.io/github/stars/khoavd18/skills?style=flat-square&amp;color=7C3AED&amp;label=Stars" alt="GitHub stars for Agent Skills Library" /></a>
+      <p>Reusable Claude Code and Codex skills for data, AI, full-stack development and DevOps, with version-pinned installs.</p>
+      <p><code>Python</code> <code>CLI</code> <code>SKILL.md</code></p>
+      <p align="center">
+        <a href="https://github.com/khoavd18/skills/blob/main/assets/skills-manager-preview.png"><img src="https://raw.githubusercontent.com/khoavd18/skills/main/assets/skills-manager-preview.png" width="100%" alt="Agent Skills CLI previewing a version-pinned install" /></a>
+      </p>
     </td>
   </tr>
 </table>
 
-### 📈 Forecasting Experiments
+## Featured Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/khoavd18/unilever-sku-recognition">Unilever SKU Recognition</a></h3>
+      <p>Finds candidate SKUs from shelf panoramas using brand detection and a 459-SKU image gallery.</p>
+      <p><code>YOLOv8</code> <code>MobileNetV3</code> <code>Expo</code></p>
+      <a href="https://github.com/khoavd18/unilever-sku-recognition/blob/main/docs/ARCHITECTURE.md">Recognition pipeline</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/khoavd18/AI_maintain">AI Maintenance Copilot</a></h3>
+      <p>Tracks assets and work orders, answers questions with citations, and runs analytics on 7.7M+ synthetic rows.</p>
+      <p><code>PostgreSQL</code> <code>Airflow</code> <code>dbt</code></p>
+      <a href="https://github.com/khoavd18/AI_maintain/blob/main/docs/portfolio/project-summary.md">Project summary</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/khoavd18/AI_Chatbot_CompanyInfo">Company Info Chatbot</a></h3>
+      <p>Answers questions about an architecture firm using hybrid search, reranking and source citations.</p>
+      <p><code>FastAPI</code> <code>Qdrant</code> <code>Streamlit</code></p>
+      <a href="https://github.com/khoavd18/AI_Chatbot_CompanyInfo/tree/main/evaluation">Evaluation suite</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/khoavd18/Wrong-lane-app">Wrong Lane App</a></h3>
+      <p>Flags wrong-lane vehicles in traffic videos using configurable lane rules.</p>
+      <p><code>YOLOv8</code> <code>OpenCV</code> <code>Streamlit</code></p>
+      <a href="https://github.com/khoavd18/Wrong-lane-app/tree/main/src/wrong_lane">Detection code</a>
+    </td>
+  </tr>
+</table>
+
+<details>
+<summary><strong>More computer vision, NLP and forecasting projects</strong></summary>
 
 | Project | Focus |
-| :--- | :--- |
-| [Bitcoin Price Forecasting · GRU](https://github.com/khoavd18/Bitcoin-Price-Forecasting-GRU-DL) | Deep learning for time series forecasting with GRU networks. |
-| [Bitcoin Price Forecasting · ML](https://github.com/khoavd18/Bitcoin-Price-Forecasting-ML) | Machine learning approaches to Bitcoin price forecasting. |
+| --- | --- |
+| [Supermarket Checkout](https://github.com/khoavd18/Supermarket-Checkout) | Product detection, counting and live checkout invoices. |
+| [ABTE Sentiment DL](https://github.com/khoavd18/ABTE-Sentiment-DL) | Aspect-based sentiment analysis with deep learning. |
+| [Sentiment Reviews ML](https://github.com/khoavd18/Sentiment-Reviews-ML) | Sentiment classification for review text. |
+| [Bitcoin Price Forecasting · GRU](https://github.com/khoavd18/Bitcoin-Price-Forecasting-GRU-DL) | Time-series forecasting with GRU networks. |
+| [Bitcoin Price Forecasting · ML](https://github.com/khoavd18/Bitcoin-Price-Forecasting-ML) | Bitcoin price forecasting with machine learning. |
 | [Sales Forecasting · ML](https://github.com/khoavd18/Sale-Forecasting-ML) | Machine learning for sales forecasting. |
 
-<p align="right"><a href="https://github.com/khoavd18?tab=repositories"><strong>View all repositories →</strong></a></p>
+</details>
 
-## 📊 GitHub Dashboard
+## Toolkit
+
+| Area | Tools |
+| --- | --- |
+| Computer vision and ML | Python, PyTorch, OpenCV, ONNX, scikit-learn |
+| Data science and engineering | Pandas, SQL, PostgreSQL, Airflow, dbt |
+| Application development | FastAPI, Next.js, React Native, Docker |
+
+## GitHub Activity
 
 <p align="center">
-  <a href="https://github.com/khoavd18"><img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=khoavd18&amp;theme=tokyonight" width="100%" alt="Khoa's GitHub contribution overview" /></a>
-</p>
-<p align="center">
-  <a href="https://github.com/khoavd18?tab=repositories"><img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=khoavd18&amp;theme=tokyonight" width="49%" alt="Languages used across Khoa's repositories" /></a>
-  <a href="https://github.com/khoavd18"><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=khoavd18&amp;theme=tokyonight" width="49%" alt="Khoa's GitHub statistics" /></a>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=khoavd18&amp;theme=tokyonight" width="100%" alt="Khoa's GitHub contribution overview" />
 </p>
 
 <details>
-<summary><strong>🔎 Explore commit languages & coding activity by hour</strong></summary>
+<summary><strong>Contribution graphs and language statistics</strong></summary>
 
-<br />
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=khoavd18&amp;theme=tokyonight" width="49%" alt="Languages used across Khoa's repositories" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=khoavd18&amp;theme=tokyonight" width="49%" alt="Khoa's GitHub statistics" />
+</p>
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=khoavd18&amp;theme=tokyonight" width="49%" alt="Languages represented in Khoa's commits" />
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=khoavd18&amp;theme=tokyonight&amp;utcOffset=7" width="49%" alt="Khoa's commit activity by hour in Vietnam time (UTC+7)" />
 </p>
-
-</details>
 
 <!-- PROFILE_ACTIVITY:START -->
 ## 📈 Activity in Motion
@@ -175,16 +138,12 @@ current_focus = {
 </p>
 <!-- PROFILE_SNAKE:END -->
 
+</details>
+
 ---
 
 <div align="center">
 
-### 💬 Let's build something useful.
-
-Interested in **AI applications, data science, and data engineering**.
-
-[Connect on LinkedIn](https://www.linkedin.com/in/khoadang18/) · [Explore my work](https://github.com/khoavd18?tab=repositories)
-
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0B1020,45:312E81,100:06B6D4&amp;height=100&amp;section=footer" width="100%" alt="Decorative indigo and cyan wave" />
+[LinkedIn](https://www.linkedin.com/in/khoadang18/) · [Facebook](https://www.facebook.com/khoa.ang.18) · [Discord](https://discord.gg/apolo11)
 
 </div>
