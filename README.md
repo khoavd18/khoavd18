@@ -2,13 +2,13 @@
 
 # Nguyễn Võ Đăng Khoa
 
-**AI Engineering · Data Science · Data Engineering**
+**Applied AI & Data Engineering**
 
-I build computer vision and RAG applications, and the data pipelines that support them.
+I build software that recognizes products in images, answers questions from documents with source citations, and turns operational data into reports. My work spans data preparation, evaluation, APIs, and user interfaces.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/khoadang18/) [![Repositories](https://img.shields.io/badge/Repositories-312E81?style=flat-square&logo=github&logoColor=white)](https://github.com/khoavd18?tab=repositories)
 
-[Popular Repositories](#popular-repositories) · [Featured Projects](#featured-projects) · [Toolkit](#toolkit) · [GitHub Activity](#github-activity)
+[Popular Repositories](#popular-repositories) · [Featured Projects](#featured-projects) · [Technical Skills](#technical-skills) · [GitHub Activity](#github-activity)
 
 </div>
 
@@ -19,8 +19,11 @@ I build computer vision and RAG applications, and the data pipelines that suppor
     <td width="50%" valign="top">
       <h3><a href="https://github.com/khoavd18/hr-ats">HR ATS</a></h3>
       <a href="https://github.com/khoavd18/hr-ats"><img src="https://img.shields.io/github/stars/khoavd18/hr-ats?style=flat-square&amp;color=7C3AED&amp;label=Stars" alt="GitHub stars for HR ATS" /></a>
-      <p>Vietnamese applicant tracking with AI-assisted CV screening and automated recruiting notifications.</p>
-      <p><code>FastAPI</code> <code>Next.js</code> <code>n8n</code></p>
+      <p>A Vietnamese recruiting app with CV parsing, AI-assisted candidate ranking for recruiter review, and reminders via n8n.</p>
+      <p>
+        <a href="https://github.com/khoavd18/hr-ats#quick-start">Demo with sample CVs</a> ·
+        <a href="https://github.com/khoavd18/hr-ats/blob/main/docs/specs/01-architecture.md">Architecture</a>
+      </p>
       <p align="center">
         <a href="https://github.com/khoavd18/hr-ats/blob/main/docs/assets/hr-ats-demo.png"><img src="https://raw.githubusercontent.com/khoavd18/hr-ats/main/docs/assets/hr-ats-demo.png" width="70%" alt="HR ATS dashboard ranking sample candidates for a job opening" /></a>
       </p>
@@ -28,8 +31,11 @@ I build computer vision and RAG applications, and the data pipelines that suppor
     <td width="50%" valign="top">
       <h3><a href="https://github.com/khoavd18/skills">Agent Skills Library</a></h3>
       <a href="https://github.com/khoavd18/skills"><img src="https://img.shields.io/github/stars/khoavd18/skills?style=flat-square&amp;color=7C3AED&amp;label=Stars" alt="GitHub stars for Agent Skills Library" /></a>
-      <p>Reusable Claude Code and Codex skills for data, AI, full-stack development and DevOps, with version-pinned installs.</p>
-      <p><code>Python</code> <code>CLI</code> <code>SKILL.md</code></p>
+      <p>A Python CLI that installs <strong>32 reusable skills</strong> for Claude Code and Codex across seven roles, with pinned versions and file hash checks.</p>
+      <p>
+        <a href="https://github.com/khoavd18/skills#quick-start">Install guide</a> ·
+        <a href="https://github.com/khoavd18/skills/blob/main/library.json">Skill catalog</a>
+      </p>
       <p align="center">
         <a href="https://github.com/khoavd18/skills/blob/main/assets/skills-manager-preview.png"><img src="https://raw.githubusercontent.com/khoavd18/skills/main/assets/skills-manager-preview.png" width="100%" alt="Agent Skills CLI previewing a version-pinned install" /></a>
       </p>
@@ -39,36 +45,45 @@ I build computer vision and RAG applications, and the data pipelines that suppor
 
 ## Featured Projects
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/khoavd18/unilever-sku-recognition">Unilever SKU Recognition</a></h3>
-      <p>Finds candidate SKUs from shelf panoramas using brand detection and a 459-SKU image gallery.</p>
-      <p><code>YOLOv8</code> <code>MobileNetV3</code> <code>Expo</code></p>
-      <a href="https://github.com/khoavd18/unilever-sku-recognition/blob/main/docs/ARCHITECTURE.md">Recognition pipeline</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/khoavd18/AI_maintain">AI Maintenance Copilot</a></h3>
-      <p>Tracks assets and work orders, answers questions with citations, and runs analytics on 7.7M+ synthetic rows.</p>
-      <p><code>PostgreSQL</code> <code>Airflow</code> <code>dbt</code></p>
-      <a href="https://github.com/khoavd18/AI_maintain/blob/main/docs/portfolio/project-summary.md">Project summary</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/khoavd18/AI_Chatbot_CompanyInfo">Company Info Chatbot</a></h3>
-      <p>Answers questions about an architecture firm using hybrid search, reranking and source citations.</p>
-      <p><code>FastAPI</code> <code>Qdrant</code> <code>Streamlit</code></p>
-      <a href="https://github.com/khoavd18/AI_Chatbot_CompanyInfo/tree/main/evaluation">Evaluation suite</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/khoavd18/Wrong-lane-app">Wrong Lane App</a></h3>
-      <p>Flags wrong-lane vehicles in traffic videos using configurable lane rules.</p>
-      <p><code>YOLOv8</code> <code>OpenCV</code> <code>Streamlit</code></p>
-      <a href="https://github.com/khoavd18/Wrong-lane-app/tree/main/src/wrong_lane">Detection code</a>
-    </td>
-  </tr>
-</table>
+### Unilever SKU Recognition
+
+**Retail computer vision**
+
+Built a mobile workflow to identify products from shelf photos. The FastAPI service stitches images into a panorama, detects products with YOLOv8, and ranks catalog matches with MobileNetV3 embeddings. An Expo app captures photos and displays results.
+
+**Scope** · The detector covers **21 brands**. The gallery contains **459 product variants (SKUs)**, and the app shows ranked candidate matches.
+
+[Repository](https://github.com/khoavd18/unilever-sku-recognition) · [Recognition pipeline](https://github.com/khoavd18/unilever-sku-recognition/blob/main/docs/ARCHITECTURE.md)
+
+### AI Maintenance Copilot
+
+**Maintenance operations and analytics**
+
+Built work-order and asset tracking, an assistant that cites maintenance manuals, and incremental reporting pipelines with PostgreSQL, Airflow, and dbt.
+
+**Benchmark** · Processed **7.7M+ synthetic rows**. After tuning concurrency and caching, median API p95 response time dropped from **4.28 s to 2.81 s** in a local load test with 50 clients.
+
+[Repository](https://github.com/khoavd18/AI_maintain) · [Project summary](https://github.com/khoavd18/AI_maintain/blob/main/docs/portfolio/project-summary.md) · [Load test report](https://github.com/khoavd18/AI_maintain/blob/main/docs/analytics-api-load-test-stage11.md)
+
+### Company Info Chatbot
+
+**Document search and retrieval-augmented generation (RAG)**
+
+Built a chatbot that answers questions about an architecture firm and shows its sources. Combined keyword and semantic search in Qdrant with a reranker to select the evidence used in each answer.
+
+**Evaluation** · The repository includes a **40-question suite** for checking answers end to end.
+
+[Repository](https://github.com/khoavd18/AI_Chatbot_CompanyInfo) · [Evaluation cases](https://github.com/khoavd18/AI_Chatbot_CompanyInfo/blob/main/evaluation/eval_cases.py)
+
+### Wrong Lane App
+
+**Traffic video analysis**
+
+Built a Streamlit app that flags vehicles using the wrong lane in recorded footage. Combined YOLOv8 vehicle detection with OpenCV video processing and configurable lane zones.
+
+**Example** · The repository includes sample footage and a JSON lane configuration.
+
+[Repository](https://github.com/khoavd18/Wrong-lane-app) · [Example lane configuration](https://github.com/khoavd18/Wrong-lane-app/blob/main/config/lanes_phamvandong.json)
 
 <details>
 <summary><strong>More computer vision, NLP and forecasting projects</strong></summary>
@@ -84,13 +99,15 @@ I build computer vision and RAG applications, and the data pipelines that suppor
 
 </details>
 
-## Toolkit
+## Technical Skills
 
-| Area | Tools |
+| Area | Skills and tools |
 | --- | --- |
-| Computer vision and ML | Python, PyTorch, OpenCV, ONNX, scikit-learn |
-| Data science and engineering | Pandas, SQL, PostgreSQL, Airflow, dbt |
-| Application development | FastAPI, Next.js, React Native, Docker |
+| Computer vision | Object detection, image embeddings and similarity search · YOLOv8, OpenCV, ONNX |
+| RAG and search | Hybrid retrieval, reranking and source attribution · Qdrant |
+| Data engineering | Incremental batch pipelines and data quality checks · SQL, PostgreSQL, Airflow, dbt |
+| Data science and evaluation | Offline evaluation and performance benchmarking · Python, pandas, scikit-learn |
+| Application development | APIs, web and mobile interfaces, and local demos · FastAPI, Next.js, React Native, Docker |
 
 ## GitHub Activity
 
